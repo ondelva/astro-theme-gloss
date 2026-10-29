@@ -3,7 +3,7 @@
 An Astro theme for a personal blog of long essays: a book page, a wide margin, and your footnotes written in it by hand. Free and MIT-licensed.
 
 [Live demo](https://gloss-free.ondelva.com) · [Pro demo](https://gloss.ondelva.com) ·
-[Get Pro](https://buy.polar.sh/polar_cl_hPrXyP9mUZP6xdiLYiPQNqpzpUWuE5gGLQ90t41idL8)
+[Get Pro](https://buy.polar.sh/polar_cl_hPrXyP9mUZP6xdiLYiPQNqpzpUWuE5gGLQ90t41idL8?utm_source=github)
 
 What's new: [release notes](https://github.com/ondelva/astro-theme-gloss/releases) · [changelog in the demo](https://gloss-free.ondelva.com/whats-new/)
 
@@ -60,7 +60,7 @@ Set `SITE_URL` to your address afterwards. See [docs/deploy.md](docs/deploy.md).
 
 The free edition is a finished essay blog with margin notes. Pro adds ways to find, mark up and keep up with what you write:
 see it at [gloss.ondelva.com](https://gloss.ondelva.com), and
-[buy it here](https://buy.polar.sh/polar_cl_hPrXyP9mUZP6xdiLYiPQNqpzpUWuE5gGLQ90t41idL8): $49 for one person, $129 for a team of up to ten.
+[buy it here](https://buy.polar.sh/polar_cl_hPrXyP9mUZP6xdiLYiPQNqpzpUWuE5gGLQ90t41idL8?utm_source=github): $49 for one person, $129 for a team of up to ten.
 
 |                | Free                             | Pro                                                                                |
 | -------------- | -------------------------------- | ---------------------------------------------------------------------------------- |
